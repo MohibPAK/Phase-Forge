@@ -1,4 +1,4 @@
-#PhaseForge — Computational Materials Science Toolkit
+# PhaseForge — Computational Materials Science Toolkit
 
 A Python toolkit for analyzing **binary alloy phase diagrams and phase
 transformations** — with an interactive, browser-based UI so it's easy to
